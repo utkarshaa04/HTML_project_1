@@ -1,0 +1,33 @@
+marquee{
+    background-color: rgb(245, 206, 155);
+    font-size: 25px;
+    margin: 4px;
+    padding: 10px 0;
+}
+
+header img{
+    display: block;
+    margin: auto;
+}
+
+.hero-section {
+    background-size: cover;      
+    background-position: center; 
+    color: white;                
+    text-align: center;         
+    padding: 10px 0px;       
+}
+.about-container {
+    display: flex;             
+    align-items: center;       
+    justify-content: center;   
+    gap: 50px;                
+    padding: 60px 10%;
+}
+footer {
+    background-color: rgb(245, 206, 155);
+    text-align: center;
+    padding: 10px 0;
+    margin-top: 40px;
+    font-size: 20px;
+}
